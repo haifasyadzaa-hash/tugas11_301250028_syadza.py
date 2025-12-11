@@ -1,0 +1,1 @@
+# tugas11_301250028_syadza.py
